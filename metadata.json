@@ -1,0 +1,7 @@
+{
+  "name": "Copy of AeroPur - Jet Engine Air Purifier",
+  "description": "A high-end landing page for a revolutionary air purifier shaped like an aircraft engine, featuring advanced filtration technology and an AI-powered air quality assistant.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
